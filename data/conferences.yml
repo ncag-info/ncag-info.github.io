@@ -3190,3 +3190,17 @@
   url: https://indico.ictp.it/event/11413/overview
   location: Trieste
   country: Italy
+
+- start: 2027-04-05
+  end: 2027-04-09
+  title: Derived geometry and applications
+  url: https://indico.zdv.uni-mainz.de/event/139/
+  location: Mainz
+  country: Germany
+
+- start: 2027-09-13
+  end: 2027-09-17
+  title: School on birational geometry and moduli theory
+  url: https://geometry-moduli-2027.esaga.net/
+  location: Essen
+  country: Germany
